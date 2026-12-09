@@ -8,10 +8,7 @@
   
 
 - 🔭 I’m currently working on Web development  
-  
-
-- 🌱 I’m currently learning Docker and Kubernetes  
-  
+    
 
 - 📫 How to reach me: AlshawafAli@outlook.com  
   
