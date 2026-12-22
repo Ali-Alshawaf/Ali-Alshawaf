@@ -1,75 +1,84 @@
 
-  
+<div align="center">
 
-### <div align="center">I'm Ali Alshawaf, a full-time Software developer freelance developer 👨‍💻</div>  
+# Hi, I'm Ali Alshawaf 👋
 
+### Backend & .NET Developer | Software Engineer
 
-- 🎓 BSc in Computer Science
-  
+Building scalable web applications and backend solutions using .NET technologies.
 
-- 🔭 I’m currently working on Web development  
-    
+🎓 BSc in Computer Science
 
-- 📫 How to reach me: AlshawafAli@outlook.com  
-  
+💻 Application Developer | Backend Development
 
-<br/>  
+📍 Saudi Arabia
 
+📫 **Contact:** [AlshawafAli@outlook.com](mailto:AlshawafAli@outlook.com)
 
+</div>
 
+---
 
-## My Skill Set
+## 🛠️ Technical Skills
 
 ### Backend Development
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="48" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/abp/abp-original.svg" height="48" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" height="50" alt="C# and .NET" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="50" alt="Swagger" />
+  <img src="https://cdn.simpleicons.org/abp/FFFFFF" height="50" alt="ABP Framework" />
 </div>
 
 ### Frontend Development
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,bootstrap" height="50" alt="Frontend technologies" />
 </div>
 
 ### Database
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=mssql" />
+  <img src="https://skillicons.dev/icons?i=mssql" height="50" alt="SQL Server" />
 </div>
 
-### DevOps & Tools
+### DevOps & Development Tools
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,azuredevops,postman" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/iis/iis-original.svg" height="48" />
+  <img src="https://skillicons.dev/icons?i=git,docker,azuredevops,postman" height="50" alt="Development tools" />
+  <img src="https://cdn.simpleicons.org/microsoft/0078D4" height="50" alt="Microsoft IIS" />
 </div>
 
-### Cloud
+### Cloud Computing
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=azure" />
+  <img src="https://skillicons.dev/icons?i=azure" height="50" alt="Microsoft Azure" />
 </div>
 
+---
 
- 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ali-alshawaf" alt="ali-alshawaf" /></a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ali-alshawaf&show_icons=true&locale=en&layout=compact" alt="ali-alshawaf" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ali-alshawaf&" alt="ali-alshawaf" /></p>
-<br/>  
-
-
-
-
-  
-
-<br/>  
+## 📊 GitHub Statistics
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Ali-Alshawaf&&style=flat-square" align="center" />
-</div>  
-  
 
-<br/>  
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ali-Alshawaf&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
 
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Alshawaf&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
+  <br/>
 
+  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ali-Alshawaf&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🏆 GitHub Profile Trophy
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Ali-Alshawaf&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
+</div>
+
+---
+
+<div align="center">
+
+  <img src="https://komarev.com/ghpvc/?username=Ali-Alshawaf&style=flat-square&color=0078D4" alt="Profile Views" />
+
+  **Thanks for visiting my profile!**
+
+</div>
