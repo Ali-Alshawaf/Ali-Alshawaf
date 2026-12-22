@@ -1,84 +1,35 @@
-
-<div align="center">
-
 # Hi, I'm Ali Alshawaf 👋
 
-### Backend & .NET Developer | Software Engineer
+**Full Stack Developer | .NET, React & Angular**
 
-Building scalable web applications and backend solutions using .NET technologies.
-
-🎓 BSc in Computer Science
-
-💻 Application Developer | Backend Development
-
-📍 Saudi Arabia
-
-📫 **Contact:** [AlshawafAli@outlook.com](mailto:AlshawafAli@outlook.com)
-
-</div>
+📍 Riyadh, Saudi Arabia · 📫 [AlshawafAli@outlook.com](mailto:AlshawafAli@outlook.com)
 
 ---
 
-## 🛠️ Technical Skills
+## Tech Stack
 
-### Backend Development
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" height="50" alt="C# and .NET" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="50" alt="Swagger" />
-  <img src="https://cdn.simpleicons.org/abp/FFFFFF" height="50" alt="ABP Framework" />
-</div>
+**Backend**
 
-### Frontend Development
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,bootstrap" height="50" alt="Frontend technologies" />
-</div>
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ABP Framework](https://img.shields.io/badge/ABP_Framework-292D3E?style=flat-square)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
 
-### Database
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=mssql" height="50" alt="SQL Server" />
-</div>
+**Frontend**
 
-### DevOps & Development Tools
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,azuredevops,postman" height="50" alt="Development tools" />
-  <img src="https://cdn.simpleicons.org/microsoft/0078D4" height="50" alt="Microsoft IIS" />
-</div>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### Cloud Computing
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=azure" height="50" alt="Microsoft Azure" />
-</div>
+**Cloud & DevOps**
 
----
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![IIS](https://img.shields.io/badge/IIS-5E5E5E?style=flat-square)
 
-## 📊 GitHub Statistics
+## Certifications
 
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Ali-Alshawaf&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ali-Alshawaf&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-  <br/>
-
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ali-Alshawaf&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-## 🏆 GitHub Profile Trophy
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Ali-Alshawaf&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</div>
-
----
-
-<div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=Ali-Alshawaf&style=flat-square&color=0078D4" alt="Profile Views" />
-
-  **Thanks for visiting my profile!**
-
-</div>
+- Microsoft Certified: Azure AI Developer Associate
+- Microsoft Certified: Azure Fundamentals (AZ-900)
