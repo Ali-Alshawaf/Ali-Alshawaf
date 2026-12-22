@@ -14,7 +14,6 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" height="48" alt="C#" title="C#" />
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" height="48" alt=".NET" title=".NET" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" title="SQL Server" />
-  <img src="https://img.shields.io/badge/ABP_Framework-292D3E?style=for-the-badge" alt="ABP Framework" />
 </p>
 
 **Frontend**
@@ -31,8 +30,15 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Azure-Dark.svg" height="48" alt="Microsoft Azure" title="Microsoft Azure" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" height="48" alt="Azure DevOps" title="Azure DevOps" />
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" height="48" alt="Docker" title="Docker" />
+</p>
+
+**Tools**
+
+<p>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" height="48" alt="Git" title="Git" />
-  <img src="https://img.shields.io/badge/IIS-5E5E5E?style=for-the-badge" alt="IIS" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VisualStudio-Dark.svg" height="48" alt="Visual Studio" title="Visual Studio" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/VSCode-Dark.svg" height="48" alt="VS Code" title="VS Code" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Postman.svg" height="48" alt="Postman" title="Postman" />
 </p>
 
 ## Certifications
