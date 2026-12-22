@@ -10,24 +10,30 @@
 
 **Backend**
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ABP Framework](https://img.shields.io/badge/ABP_Framework-292D3E?style=flat-square)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CS.svg" height="48" alt="C#" title="C#" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/DotNet.svg" height="48" alt=".NET" title=".NET" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="48" alt="SQL Server" title="SQL Server" />
+  <img src="https://img.shields.io/badge/ABP_Framework-292D3E?style=for-the-badge" alt="ABP Framework" />
+</p>
 
 **Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/React-Dark.svg" height="48" alt="React" title="React" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Angular-Dark.svg" height="48" alt="Angular" title="Angular" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/TypeScript.svg" height="48" alt="TypeScript" title="TypeScript" />
+</p>
 
 **Cloud & DevOps**
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![IIS](https://img.shields.io/badge/IIS-5E5E5E?style=flat-square)
+<p>
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Azure-Dark.svg" height="48" alt="Microsoft Azure" title="Microsoft Azure" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg" height="48" alt="Azure DevOps" title="Azure DevOps" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" height="48" alt="Docker" title="Docker" />
+  <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" height="48" alt="Git" title="Git" />
+  <img src="https://img.shields.io/badge/IIS-5E5E5E?style=for-the-badge" alt="IIS" />
+</p>
 
 ## Certifications
 
