@@ -17,15 +17,14 @@
 
 
 
+
 ## My Skill Set
 
 ### Backend Development
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet" />
-  <br/>
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/ABP_Framework-FF6B35?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" height="48" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/abp/abp-original.svg" height="48" />
 </div>
 
 ### Frontend Development
@@ -35,25 +34,19 @@
 
 ### Database
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=sqlserver" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=amazondynamodb&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=mssql" />
 </div>
 
-### DevOps & Development Tools
+### DevOps & Tools
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,azure" />
-  <br/>
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
-  <img src="https://img.shields.io/badge/IIS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=git,docker,azuredevops,postman" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/iis/iis-original.svg" height="48" />
 </div>
 
 ### Cloud
 <div align="center">
   <img src="https://skillicons.dev/icons?i=azure" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </div>
-<br/>  
 
 
  
